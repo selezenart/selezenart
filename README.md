@@ -2,7 +2,7 @@
 
 **Software developer · TypeScript & Python · Student at 42 Heilbronn**
 
-📍 Erlangen, Germany · ✉️ [artem.selezen@yahoo.com](mailto:artem.selezen@yahoo.com) · [LinkedIn](https://www.linkedin.com/in/artem-selezen/)
+📍 Heilbronn, Germany · ✉️ [artemselezen.dev@gmail.com](mailto:artemselezen.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/artem-selezen/)
 
 I build backend services, integrations and the occasional pixel-pushing renderer. M.Sc. in Information Systems, now going deep on low-level C at 42 Heilbronn. English C1 · German B2 · Ukrainian & Russian native.
 
@@ -43,4 +43,4 @@ I build backend services, integrations and the occasional pixel-pushing renderer
 ## Let's talk
 
 Open to junior developer, Werkstudent and internship roles in Germany and across Europe.
-✉️ [artem.selezen@yahoo.com](mailto:artem.selezen@yahoo.com)
+✉️ [artemselezen.dev@gmail.com](mailto:artemselezen.dev@gmail.com)
